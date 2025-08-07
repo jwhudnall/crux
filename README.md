@@ -28,6 +28,9 @@ Used to connect to Microsoft Outlook and retrieve email data via the Graph API.
 ### 🔐 Azure Identity / Microsoft Authentication
 Securely authenticates with Microsoft services using OAuth2 and app credentials.
 
+### Artifical Intelligence
+The tool leverages Azure's OpenAI studio, leveraging the `gpt-35-turbo` model.
+
 ## TODO:
 - Port the CLI interface into a more elegant UI.
 - Integrate voice, so email summaries can be delivered audibly. 
